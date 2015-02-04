@@ -1,6 +1,8 @@
 #Design Document
 
 * Language: C++ (w/C++14)
+  * Source File Extension .cc
+  * Header File Extension .h
 * Compiler: g++
 * Build System: cmake
 * Testing Framework: [GoogleTest](https://code.google.com/p/googletest/)

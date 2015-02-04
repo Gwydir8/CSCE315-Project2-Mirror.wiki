@@ -9,6 +9,10 @@
 
 ##Database Engine
 ###State the purpose of your project/sub-system
+* write a few paragraphs that describe what the project or sub-system does.
+  * What is the problem it is trying to solve?
+  * Why does it need to exist?
+  * Who will use it?
 ###Define the high level entities in your design
 ###For each entity, define the low level design
 ####Grammar:

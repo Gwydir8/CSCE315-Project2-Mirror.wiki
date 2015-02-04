@@ -11,6 +11,7 @@
 
 * Daniel Koon
   * kadekoon@tamu.edu
+
 ## Our Partner Team (#16)
 * Jason Krezinski
   * jasonkrez@tamu.edu

@@ -1,4 +1,10 @@
 #Design Document
+
+* Language: C++ (w/C++14)
+* Compiler: g++
+* Build System: cmake
+* Testing Framework: [GoogleTest](https://code.google.com/p/googletest/)
+
 ##Database Engine
 ###State the purpose of your project/sub-system
 ###Define the high level entities in your design

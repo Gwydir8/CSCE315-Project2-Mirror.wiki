@@ -3,9 +3,9 @@
 * Language: C++ (w/C++14)
   * Source File Extension .cc
   * Header File Extension .h
-* Compiler: g++
-* Build System: cmake
-* Testing Framework: [GoogleTest](https://code.google.com/p/googletest/)
+* Compiler: g++ (v 4.9.0)
+* Build System: cmake (v 2.8.12)
+* Testing Framework: [GoogleTest (v 1.7.0)](https://code.google.com/p/googletest/)
 
 ##Database Engine
 ###State the purpose of your project/sub-system

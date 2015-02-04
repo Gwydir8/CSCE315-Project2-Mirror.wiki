@@ -13,6 +13,7 @@
   * What is the problem it is trying to solve?
   * Why does it need to exist?
   * Who will use it?
+
 ###Define the high level entities in your design
 ###For each entity, define the low level design
 ####Grammar:
@@ -104,6 +105,7 @@ program := { ( query | command ) }
   * What is the problem it is trying to solve?
   * Why does it need to exist?
   * Who will use it?
+
 ###Define the high level entities in your design
 ###For each entity, define the low level design
 ###Benefits, assumptions, risks/issues

@@ -9,10 +9,14 @@
 
 ##Database Engine
 ###State the purpose of your project/sub-system
-* write a few paragraphs that describe what the project or sub-system does.
-  * What is the problem it is trying to solve?
-  * Why does it need to exist?
-  * Who will use it?
+The Database Engine is a Database Management System (DBMS) based on
+the principles of relational algebra. The Engine understands a subset
+of the SQL language (defined below).
+
+Database Engines are needed to quickly create, access and edit
+databases in order to implement a variety of applications. Many
+applications can be implemented on top of a database, e.g. payrolls,
+banking systems, blogs, etc.
 
 ###Define the high level entities in your design
 ###For each entity, define the low level design

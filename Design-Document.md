@@ -1,4 +1,4 @@
-#Database Document
+#Design Document
 ##Database Engine
 ###State the purpose of your project/sub-system
 ###Define the high level entities in your design

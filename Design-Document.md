@@ -10,5 +10,5 @@
 ###For each entity, define the low level design
 ###Benefits, assumptions, risks/issues
 
-#References
+##References
 * [How to write an effective design document](http://blog.slickedit.com/2007/05/how-to-write-an-effective-design-document/)

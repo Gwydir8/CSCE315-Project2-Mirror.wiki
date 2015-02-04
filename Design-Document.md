@@ -19,7 +19,26 @@ applications can be implemented on top of a database, e.g. payrolls,
 banking systems, blogs, etc.
 
 ###Define the high level entities in your design
+Database := "A Collection of Tables"
+Table := "A List of N-Tuples, with Attributes for Columns N-Tuples for Rows"
+Tuples := "A list of entries with types given by the attribute"
+
+Query := "A valid statement according to the grammar that operators
+on the database"
+
+Engine := "A program to create, access and edit a database"
+App := "Sits on top of a Database Engine and implements and front-end,
+(e.g. blog)"
+
+TODO: Create Diagram
 ###For each entity, define the low level design
+A tuple will be implemented using a
+std::vector<std::vector<string>> tuple. Each entry, n in the vector will be a
+attribute for column n.
+
+A Table is a std::set of tuples. A table can hold any number of
+tuples with any number of attributes.
+
 ####Grammar:
 ```
 query := relation-name <- expr ;

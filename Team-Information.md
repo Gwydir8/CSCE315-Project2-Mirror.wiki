@@ -1,6 +1,6 @@
 # Team Information
 ## Our Team (#15)
-* Rabia Gononu
+* Rabia Gunonu
   * sgunonu@tamu.edu
 
 * Sam Gwydir

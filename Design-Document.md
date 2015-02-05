@@ -29,6 +29,21 @@ The Database Management System has 4 main parts:
   3. **File I/O** := The I/O arm handles how the database is represented on the filesystem
   
 
+* **Database** := The Database is a Collection of Tables
+* **Tables** := The Blog App will have the following Tables
+  * **Posts** (**ID**, Title, AuthorID, DateTime, Content, CommentEnabled)
+    * ID: INT, Title: VARCHAR(1024), AuthorID: INT, DateTime: TIMESTAMP,
+      Content: VARCHAR(32768), CommentEnabled: BOOLEAN
+  * **Authors** (**ID**, Name)
+    * ID: INT, Name: VARCHAR(128)
+  * **Tags** (**ID**, Name)
+    * ID: INT, Name: VARCHAR(128)
+  * **TagMap** (**ID**, PostID, TagID)
+    * ID: INT, PostID: INT, TagID, INT
+  * **Comments** (**ID**, **PostID**, **AuthorID**, **DateTime**, Content, inRefToID)
+    * ID: INT, PostID: INT, AuthorID: INT, DateTime: TIMESTAMP,
+      Content: VARCHAR(2048), inRefToID: INT
+
 * **Database** := A Collection of Tables
   * **Table** := A List of N-Tuples, with Attributes for Columns N-Tuples for Rows
   * **Tuples** := A list of entries with types given by the attribute

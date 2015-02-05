@@ -9,6 +9,8 @@ git clone git@github.tamu.edu:gwydir8/CSCE315-Project2.git ~/CSCE315/Project2
 
 ##How to commit updates
 ```bash
+# Before Editing, pull
+git pull
 # Make edits to file1.cc file2.h
 ...
 # stage files

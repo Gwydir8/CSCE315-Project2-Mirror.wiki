@@ -27,29 +27,36 @@ The Database Management System has 4 main parts:
   1. **Parser** := The Parser breaks down queries into functions and classes in C++ that the Engine understands
   2. **DML Interface** := The DML Interface handles the queries sent from the DB App and sends back the queried information
   3. **File I/O** := The I/O arm handles how the database is represented on the filesystem
-  
 
+###Database
+* **Database** := A Collection of Tables
+  * **Table** := A List of N-Tuples, with Attributes for Columns N-Tuples for Rows
+  * **Tuples** := A list of entries with types given by the attribute
+
+* A post has 1 author, many tags, and if it has comments enabled, many comments.
+* An author has many posts and many comments.
+* A tag has many posts.
+* A comment has 1 author, 1 post and references at most 1 other comment.
+
+For Entity-Relationship Diagram:
 * **Database** := The Database is a Collection of Tables
 * **Tables** := The Blog App will have the following Tables
   * **Posts** (**ID**, Title, AuthorID, DateTime, Content, CommentEnabled)
-    * ID: INT, Title: VARCHAR(1024), AuthorID: INT, DateTime: TIMESTAMP,
-      Content: VARCHAR(32768), CommentEnabled: BOOLEAN
+    * ID: INT, Title: VARCHAR(1024), AuthorID: INT, DateTime: TIMESTAMP, Content: VARCHAR(32768), CommentEnabled: BOOLEAN
+    * A Post has 1 author
   * **Authors** (**ID**, Name)
     * ID: INT, Name: VARCHAR(128)
   * **Tags** (**ID**, Name)
     * ID: INT, Name: VARCHAR(128)
   * **TagMap** (**ID**, PostID, TagID)
-    * ID: INT, PostID: INT, TagID, INT
+    * ID: INT, PostID: INT, TagID: INT
+    * TagMap maps posts to tags. Each row has 1 postID and 1
+      TagID. For a post to have many tags it must have many rows, 1
+      for each tag.
   * **Comments** (**ID**, **PostID**, **AuthorID**, **DateTime**, Content, inRefToID)
-    * ID: INT, PostID: INT, AuthorID: INT, DateTime: TIMESTAMP,
-      Content: VARCHAR(2048), inRefToID: INT
-
-* **Database** := A Collection of Tables
-  * **Table** := A List of N-Tuples, with Attributes for Columns N-Tuples for Rows
-  * **Tuples** := A list of entries with types given by the attribute
-
-* **Engine** := A program to create, access and edit a database using queries
-  * **Query** := A valid statement according to the grammar that operators on the database
+    * ID: INT, PostID: INT, AuthorID: INT, DateTime: TIMESTAMP, Content: VARCHAR(2048), inRefToID: INT
+    * A Comment has 1 post, 1 author, and references 1 other comment
+      or 0 (it is the root comment)
 
 TODO: Create Diagram
 ##Low Level Design

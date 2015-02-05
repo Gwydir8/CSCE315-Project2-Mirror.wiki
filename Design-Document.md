@@ -29,10 +29,12 @@ The Database Management System has 4 main parts:
   3. **File I/O** := The I/O arm handles how the database is represented on the filesystem
 
 ###Database
+####Definitions
 * **Database** := A Collection of Tables
   * **Table** := A List of N-Tuples, with Attributes for Columns N-Tuples for Rows
   * **Tuples** := A list of entries with types given by the attribute
 
+####Relationships
 * A post has 1 author, many tags, and if it has comments enabled, many comments.
 * An author has many posts and many comments.
 * A tag has many posts.

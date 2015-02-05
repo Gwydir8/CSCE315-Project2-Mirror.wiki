@@ -73,7 +73,16 @@ We have chosen the following languages and frameworks.
 * Testing Framework: [GoogleTest (v 1.7.0)](https://code.google.com/p/googletest/)
 
 ###Database App
-...
+There are three parts to a database app:
+#### User I/O
+The App defines a CLI interface for the user
+TODO: NOT DONE
+#### App Logic
+The App handles how it makes use of the DBMS, what tables contain what, how views are constructed, etc.
+TODO: NOT DONE
+#### DBMS
+The App Logic interfaces with the DBMS through the DML interface
+TODO: NOT DONE
 ###Database Management System
 #### File I/O
 The File I/O arm of the Database Management System directly reads and

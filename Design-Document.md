@@ -23,14 +23,10 @@ There are three parts to a database app:
 ###Database Management System
 The Database Management System has 4 main parts:
 
-* **Engine** := The Engine is the core of the DBMS. It validates the actions of each of its three
-  arms
-  1. **Parser** := The Parser breaks down queries into functions and
-  classes in C++ that the Engine understands
-  2. **DML Interface** := The DML Interface handles the queries sent
-  from the DB App and sends back the queried information
-  3. **File I/O** := The I/O arm handles how the database is
-    represented on the filesystem
+* **Engine** := The Engine is the core of the DBMS. It validates the actions of each of its three arms
+  1. **Parser** := The Parser breaks down queries into functions and classes in C++ that the Engine understands
+  2. **DML Interface** := The DML Interface handles the queries sent from the DB App and sends back the queried information
+  3. **File I/O** := The I/O arm handles how the database is represented on the filesystem
   
 
 * **Database** := A Collection of Tables

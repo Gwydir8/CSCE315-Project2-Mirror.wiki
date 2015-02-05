@@ -7,8 +7,10 @@
 * Build System: cmake (v 2.8.12)
 * Testing Framework: [GoogleTest (v 1.7.0)](https://code.google.com/p/googletest/)
 
-##Database Engine
-###State the purpose of your project/sub-system
+##State the purpose of your project/sub-system
+###Database App Testing
+...
+###Database Engine
 The Database Engine is a Database Management System (DBMS) based on
 the principles of relational algebra. The Engine understands a subset
 of the SQL language (defined below).
@@ -18,7 +20,10 @@ databases in order to implement a variety of applications. Many
 applications can be implemented on top of a database, e.g. payrolls,
 banking systems, blogs, etc.
 
-###Define the high level entities in your design
+##Define the high level entities in your design
+###Database App Testing
+...
+###Database Engine
 Database := "A Collection of Tables"
 Table := "A List of N-Tuples, with Attributes for Columns N-Tuples for Rows"
 Tuples := "A list of entries with types given by the attribute"
@@ -31,7 +36,10 @@ App := "Sits on top of a Database Engine and implements and front-end,
 (e.g. blog)"
 
 TODO: Create Diagram
-###For each entity, define the low level design
+##For each entity, define the low level design
+###Database App Testing
+...
+###Database Engine
 A tuple will be implemented using a
 std::vector<std::vector<string>> tuple. Each entry, n in the vector will be a
 attribute for column n.
@@ -120,18 +128,10 @@ program := { ( query | command ) }
 
 
 ```
-###Benefits, assumptions, risks/issues
-
-##Database App Testing
-###State the purpose of your project/sub-system
-* write a few paragraphs that describe what the project or sub-system does.
-  * What is the problem it is trying to solve?
-  * Why does it need to exist?
-  * Who will use it?
-
-###Define the high level entities in your design
-###For each entity, define the low level design
-###Benefits, assumptions, risks/issues
+##Benefits, assumptions, risks/issues
+###Database App Testing
+...
+###Database Engine
 
 ##References
 * [How to write an effective design document](http://blog.slickedit.com/2007/05/how-to-write-an-effective-design-document/)

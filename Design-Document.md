@@ -60,7 +60,7 @@ For Entity-Relationship Diagram:
     * A Comment has 1 post, 1 author, and references 1 other comment
       or 0 (it is the root comment)
 
-TODO: Create Diagram
+![Entity-Relationship Diagram for Database](https://github.tamu.edu/gwydir8/CSCE315-Project2/raw/master/docs/Entity-Relationship%20Diagram.png)
 ##Low Level Design
 ### Design Choices
 We have chosen the following languages and frameworks.

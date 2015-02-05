@@ -74,13 +74,24 @@ We have chosen the following languages and frameworks.
 
 ###Database App
 ...
-###Database Engine
-A tuple will be implemented using a
-`std::vector<std::vector<string>> tuple`. Each entry, n in the vector will be a
-attribute for column n.
-
-A Table is a std::set of tuples. A table can hold any number of
-tuples with any number of attributes.
+###Database Management System
+#### File I/O
+The File I/O arm of the Database Management System directly reads and
+writes the ASCII text files that represent the tables in the database.
+#### Parser
+The Parser arm of the DBMS parses SQL and translates this into
+functions that the Engine can directly work with (C++ functions/Classes).
+#### Engine
+The Engine sits between the other 3 arms of the DBMS. It controls
+communications between each arm. For example, a query may come over
+the DML interface. The Engine asks the parser to translate the
+actions. The Engine then may read or write the database through the
+File I/O arm according to the query and then transmit the output back
+over the DML interface.
+#### DML Interface
+The DML Interface handles the queries sent from the DB App and sends
+back the queried information. It alone directly communicates with the
+DB App and formats input and output accordingly.
 
 ##Benefits, Assumptions, & Risks
 ###Benefits

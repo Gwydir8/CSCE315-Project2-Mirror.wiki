@@ -105,7 +105,15 @@ DB App and formats input and output accordingly.
 ##Benefits, Assumptions, & Risks
 ###Benefits
 ###Assumptions
+The Database Application and DBMS itself make the assumption that the
+app and database will be stored and run locally.
 ###Risks
+Because our App and Database are only meant to be run locally, there
+is absolutely no security of any type implemented. There is no sort of
+authentication before creating a post or comment, one could easily
+masquerade as someone else in a post or the comments section. The only
+type of authentication is whatever may be implemented on the system
+being used to run the App and Database.
 
 ***
 ######References

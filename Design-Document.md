@@ -1,12 +1,5 @@
 #Design Document
 
-* Language: C++ (w/C++14)
-  * Source File Extension .cc
-  * Header File Extension .h
-* Compiler: g++ (v 4.9.0)
-* Build System: cmake (v 2.8.12)
-* Testing Framework: [GoogleTest (v 1.7.0)](https://code.google.com/p/googletest/)
-
 ##Purpose of Project
 ###Database App
 ...
@@ -36,6 +29,16 @@ banking systems, blogs, etc.
 
 TODO: Create Diagram
 ##Low Level Design
+### Design Choices
+We have chosen the following languages and frameworks.
+
+* Language: C++ (w/C++14)
+  * Source File Extension .cc
+  * Header File Extension .h
+* Compiler: g++ (v 4.9.0)
+* Build System: cmake (v 2.8.12)
+* Testing Framework: [GoogleTest (v 1.7.0)](https://code.google.com/p/googletest/)
+
 ###Database App
 ...
 ###Database Engine

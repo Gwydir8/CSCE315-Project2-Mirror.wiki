@@ -2,7 +2,14 @@
 
 ##Purpose of Project
 ###Database App
-...
+
+The whole project consists of two parts; the database management system, and the database application. These two parts will work together to achieve a user-friendly electronic diary application. However, without both parts the system cannot work. The database management system is required to provide relational algebra in order to manipulate relations.
+The data base application covers aspects that a DML doesn’t cover. 
+
+The DML does not include input and output controls or any control flows. With the help of a hybrid code where the main language is C++, we can make most of the user interface. This will provide display menus, keyboard inputs from the users and outputs of the application. Thus, with this application the DML will become more user-friendly.
+
+The end result of the application and the DML together will function like a blog. This blog will have a user interface with the help of the application and therefore, it will be useful to people who are seeking to use a social electronic diary.
+
 ###Database Engine
 The Database Engine is a Database Management System (DBMS) based on
 the principles of relational algebra. The Engine understands a subset

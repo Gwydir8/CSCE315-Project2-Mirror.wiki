@@ -22,18 +22,17 @@ banking systems, blogs, etc.
 
 ##Define the high level entities in your design
 ###Database App
-...
+
+* *App* := "Sits on top of a Database Engine and implements and front-end, (e.g. blog)"
+
 ###Database Engine
-Database := "A Collection of Tables"
-Table := "A List of N-Tuples, with Attributes for Columns N-Tuples for Rows"
-Tuples := "A list of entries with types given by the attribute"
 
-Query := "A valid statement according to the grammar that operators
-on the database"
+* *Database* := "A Collection of Tables"
+  * *Table* := "A List of N-Tuples, with Attributes for Columns N-Tuples for Rows"
+  * *Tuples* := "A list of entries with types given by the attribute"
 
-Engine := "A program to create, access and edit a database"
-App := "Sits on top of a Database Engine and implements and front-end,
-(e.g. blog)"
+* *Engine* := "A program to create, access and edit a database using queries"
+  * *Query* := "A valid statement according to the grammar that operators on the database"
 
 TODO: Create Diagram
 ##For each entity, define the low level design

@@ -7,8 +7,8 @@
 * Build System: cmake (v 2.8.12)
 * Testing Framework: [GoogleTest (v 1.7.0)](https://code.google.com/p/googletest/)
 
-##State the purpose of your project/sub-system
-###Database App Testing
+##Purpose of Project
+###Database App
 ...
 ###Database Engine
 The Database Engine is a Database Management System (DBMS) based on
@@ -21,7 +21,7 @@ applications can be implemented on top of a database, e.g. payrolls,
 banking systems, blogs, etc.
 
 ##Define the high level entities in your design
-###Database App Testing
+###Database App
 ...
 ###Database Engine
 Database := "A Collection of Tables"
@@ -37,7 +37,7 @@ App := "Sits on top of a Database Engine and implements and front-end,
 
 TODO: Create Diagram
 ##For each entity, define the low level design
-###Database App Testing
+###Database App
 ...
 ###Database Engine
 A tuple will be implemented using a
@@ -129,7 +129,7 @@ program := { ( query | command ) }
 
 ```
 ##Benefits, assumptions, risks/issues
-###Database App Testing
+###Database App
 ...
 ###Database Engine
 

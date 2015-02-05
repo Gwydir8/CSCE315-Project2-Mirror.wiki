@@ -43,7 +43,7 @@ We have chosen the following languages and frameworks.
 ...
 ###Database Engine
 A tuple will be implemented using a
-std::vector<std::vector<string>> tuple. Each entry, n in the vector will be a
+`std::vector<std::vector<string>> tuple`. Each entry, n in the vector will be a
 attribute for column n.
 
 A Table is a std::set of tuples. A table can hold any number of
@@ -54,5 +54,6 @@ tuples with any number of attributes.
 ###Assumptions
 ###Risks
 
-##References
+***
+######References
 * [How to write an effective design document](http://blog.slickedit.com/2007/05/how-to-write-an-effective-design-document/)

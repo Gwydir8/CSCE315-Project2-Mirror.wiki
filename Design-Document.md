@@ -35,7 +35,7 @@ The Database Management System has 4 main parts:
   2. **DML Interface** := The DML Interface handles the queries sent from the DB App and sends back the queried information
   3. **File I/O** := The I/O arm handles how the database is represented on the filesystem
 
-![Database Engine Diagram](https://github.tamu.edu/gwydir8/CSCE315-Project2/raw/master/docs/DBEngine%20Diagram.png)
+![Database Engine Diagram](https://github.com/gwydir8/CSCE315-Project2/raw/master/docs/DBEngine%20Diagram.png)
 ###Database
 ####Definitions
 * **Database** := A Collection of Tables
@@ -68,7 +68,7 @@ For Entity-Relationship Diagram:
     * A Comment has 1 post, 1 author, and references 1 other comment
       or 0 (it is the root comment)
 
-![Entity-Relationship Diagram for Database](https://github.tamu.edu/gwydir8/CSCE315-Project2/raw/master/docs/Entity-Relationship%20Diagram.png)
+![Entity-Relationship Diagram for Database](https://github.com/gwydir8/CSCE315-Project2/raw/master/docs/Entity-Relationship%20Diagram.png)
 ##Low Level Design
 ### Design Choices
 We have chosen the following languages and frameworks.

@@ -85,8 +85,7 @@ There are three parts to a database app:
 #### User I/O
 The App defines a CLI interface for the user. In other words it allows input and outputs interactions between user and the app. It takes in command line inputs from user and loads the information into the application.
 #### App Logic
-The App handles how it makes use of the DBMS, what tables contain what, how views are constructed, etc.
-TODO: NOT DONE
+The application decides how it will utilize the information that the DBMS contains. For example, tables contain information of all entries, they contain author’s name the title of the post, the date of when the post was created. The app will make use of this information accordingly, so if the user wants to look at an entry from a date, the application will go through the tables and pull out entries from that date.
 #### DBMS
 The App Logic interfaces with the DBMS through the DML interface. SQL data change statements modify stored data but not the schema or the database objects. SQL manipulates persistent database objects using the SQL schema states (select, insert, update and delete.)
 ###Database Management System

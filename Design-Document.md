@@ -112,17 +112,20 @@ DB App and formats input and output accordingly.
 ###Benefits
 TODO
 ###Assumptions
-The Database Application and DBMS itself make the assumption that the
+1.) The Database Application and DBMS itself make the assumption that the
 app and database will be stored and run locally.
+
+2.) Another assumption that the Database application makes is that the information input by the user is correct and that the database will be able to interpret the information and send the right information.
 TODO
 ###Risks
-Because our App and Database are only meant to be run locally, there
+1.) Because our App and Database are only meant to be run locally, there
 is absolutely no security of any type implemented. There is no sort of
 authentication before creating a post or comment, one could easily
 masquerade as someone else in a post or the comments section. The only
 type of authentication is whatever may be implemented on the system
 being used to run the App and Database.
 
+2.) The application will have error checking however sometimes the input seems right but it is actually not right. For example, if a person's entry includes something out of the ordinary like a semicolon, that could harm the database. So, assuming that the user will give a correct input could be harmful to the database.
 ***
 ######References
 * [How to write an effective design document](http://blog.slickedit.com/2007/05/how-to-write-an-effective-design-document/)

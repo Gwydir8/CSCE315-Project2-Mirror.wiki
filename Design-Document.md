@@ -26,7 +26,7 @@ There are three parts to a database app:
 * **User I/O** := The App defines a CLI interface for the user
 * **App Logic** := The App handles how it makes use of the DBMS, what tables contain what, how views are constructed, etc.
 * **DBMS** := The App Logic interfaces with the DBMS through the DML interface
-
+TODO: DIAGRAM
 ###Database Management System
 The Database Management System has 4 main parts:
 
@@ -109,9 +109,11 @@ DB App and formats input and output accordingly.
 
 ##Benefits, Assumptions, & Risks
 ###Benefits
+TODO
 ###Assumptions
 The Database Application and DBMS itself make the assumption that the
 app and database will be stored and run locally.
+TODO
 ###Risks
 Because our App and Database are only meant to be run locally, there
 is absolutely no security of any type implemented. There is no sort of

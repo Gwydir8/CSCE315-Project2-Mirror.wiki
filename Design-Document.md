@@ -111,6 +111,7 @@ DB App and formats input and output accordingly.
 
 ##Benefits, Assumptions, & Risks
 ###Benefits
+Since the end result will be a simple application only for electronic diary purposes, it will be a simple application that is user-friendly. It will have simple design so people of all ages can use the database application without trouble.
 TODO
 ###Assumptions
 1.) The Database Application and DBMS itself make the assumption that the

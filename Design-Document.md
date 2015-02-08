@@ -26,6 +26,7 @@ There are three parts to a database app:
 * **User I/O** := The App defines a CLI interface for the user
 * **App Logic** := The App handles how it makes use of the DBMS, what tables contain what, how views are constructed, etc.
 * **DBMS** := The App Logic interfaces with the DBMS through the DML interface
+
 ![prob2](https://github.tamu.edu/github-enterprise-assets/0000/0780/0000/0187/12612fa0-afc7-11e4-9f2c-6d66ce502755.jpg)
 
 ###Database Management System

@@ -7,8 +7,7 @@ This is how I think the app can make use of the db.These aren't real functions y
 #include "database.h"
 #include "sqltypes.h"
 
-    int
-    main() {
+int main() {
 
   // Create Database
   Database db();

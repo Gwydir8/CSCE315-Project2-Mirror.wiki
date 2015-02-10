@@ -19,6 +19,8 @@ int main() {
       "enableComments BOOLEAN) PRIMARY KEY(id)");
 
   // Write Tables
+  db.writeall();
   // Close Tables
+  db.closeall();
 }
 ```

@@ -98,10 +98,11 @@ GROUP (4:00-6:30PM):
  * Changed openTable incrementations because there were one too many outputs.
  * Added some parts of the relational algebra.
 
-Sam Gwydir (9:30-10:03):
+Sam Gwydir (9:30-11:45):
  * Added find_relation to engine.cc.
  * Implemented engine.cc, relation.cc, relation.h, main.cc and engine.h to make sure 
   everything compile with the latest additions. 
+ * Changed main.cc to test every part of the engine.
 
-GROUP(10:30-11:30PM):
+GROUP(11:45-11:50PM):
  * Did final testing and compiling before turning in the assignment.  

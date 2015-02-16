@@ -1,10 +1,11 @@
 #Development Log
 
-* February ...,2015():
+* February 5, 2015(9:00-9:20AM):
 Sam Gwydir
  * Created Repository
  * Created Development Log and Design Document Stubs
  * Created Team Info Page
+
 * February 9, 2015
 
 Sam Gwydir (10:00-11:00AM): 

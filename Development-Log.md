@@ -1,6 +1,104 @@
 #Development Log
 
-* 201502040917 - Sam Gwydir
-  * Created Repository
-  * Created Development Log and Design Document Stubs
-  * Created Team Info Page
+* February ...,2015():
+Sam Gwydir
+ * Created Repository
+ * Created Development Log and Design Document Stubs
+ * Created Team Info Page
+* February 9, 2015
+
+Sam Gwydir (10:00-11:00AM): 
+ * Added execDML to engine.h
+ * Declared and added return type for createTable in engine.h
+ * Added new functions to engine.h and commented on parts that have to be implemented.
+
+* February 10, 2015
+
+Sam Gwydir (3:10-4:00PM):
+ * Added Sqltypes.h to the engine folder.
+ * Added relation.h and attribute.h to the engine folder.
+ * Added an INVALID type to sqltypes.h
+ * Changed createTable in engine.h.
+
+* February 11, 2015
+
+Daniel Koon (5:03-6:11PM): 
+ * Added setters to attribute.h .
+ * Defined createTable in engine.h.
+ * Included primarykey() in relations.h.
+
+Sam Gwydir (8:00-8:39PM):
+ * Added more function declarations to engine.h: dropTable, inserTuple, showTable, 
+ dropTuple and closeTable.
+
+
+* February 12, 2015
+
+Daniel Koon (7:12-9:09PM):
+ * Added getters and setters to relation.h.
+ * Added operators to sqltypes.h.
+ * Implemented engine.h, engine.cc and relation.h: added find_table, get_table, 
+ get_all_tables and rename_attribute.
+
+* February 13, 2015
+
+GROUP (4:10-5:10PM):
+ * Changed attribute.h to column.h, now there is no need for attributes.
+ * Fixed openTable to a point where it returns the success of constructor.
+ * Made it so that a tuple contains a vector of strings.
+
+Daniel Koon (6:00-7:12PM):
+ * Defined insertTuple in engine.cc.
+ * Defined writeTable in engine.cc.
+ * Fixed bools in column.h.
+
+Nicolas Juarez (6:13-6:45PM):
+ * Added rename_table to relation.h.
+
+* February 14, 2015
+
+Rabia Gunonu (5:20-6:22PM):
+ * Fixed unsigned int errors in engine.cc.
+ * Defined dropTable in engine.cc.
+
+Daniel Koon (6:10-7:05PM):
+ * Defined showTable in engine.cc.
+ * Added constructors.
+ * Defined setTable and dropTuple in engine.cc.
+
+Sam Gwydir (6:10-7:22PM):
+ * Added main.cc that tests the database.
+ * Fixed some simple errors such as semicolons and extra commas.
+ * Added build instructions and fixed Cmake.
+ * Compiled the files.
+
+* February 15, 2015:
+
+Sam Gwdir (9:00-11:03AM)
+ * Created a line drawing function in main.cc.
+ * Added list and print open tables in main.cc
+ * Shortened some functions to have better readability.
+ * Added Insert_Entry, [] operator to column.h.
+ * Used insert_entry instead of push_back in engine.cc.
+ * Fixed the code to a point where –Wreorder warnings don’t show anymore.
+
+
+
+Nicolas Juarez (8:30-9:30AM):
+ * Fixed comments and indentation
+
+Daniel Koon (2:10-3:13PM):
+ * Defined find_tuple_index
+ * Defined dropTuple, dropTable, setTable and showTable
+
+Rabia Gunonu (2:10-3:13PM):
+ * Added constructors
+
+GROUP (4:00-6:30PM):
+ * Rearranged logic readability. Some lines are easier to read now.
+ * Fixed openTable bug. Now the table writes outputs correctly.
+ * Changed openTable incrementations because there were one too many outputs.
+ * Added some parts of the relational algebra.
+
+GROUP(10:00-11:00PM):
+ * Did final testing and compiling before turning in the assignment.  

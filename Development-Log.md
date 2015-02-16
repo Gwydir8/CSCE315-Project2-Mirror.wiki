@@ -1,6 +1,6 @@
 #Development Log
 
-* February 5, 2015(9:00-9:20AM):
+* ## February 5, 2015(9:00-9:20AM):
 
 Sam Gwydir
  * Created repository.

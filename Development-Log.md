@@ -1,10 +1,11 @@
 #Development Log
 
 * February 5, 2015(9:00-9:20AM):
+
 Sam Gwydir
- * Created Repository
- * Created Development Log and Design Document Stubs
- * Created Team Info Page
+ * Created repository.
+ * Created development log and design document stubs.
+ * Created team info page
 
 * February 9, 2015
 
@@ -31,7 +32,6 @@ Daniel Koon (5:03-6:11PM):
 Sam Gwydir (8:00-8:39PM):
  * Added more function declarations to engine.h: dropTable, inserTuple, showTable, 
  dropTuple and closeTable.
-
 
 * February 12, 2015
 
@@ -83,17 +83,15 @@ Sam Gwdir (9:00-11:03AM)
  * Used insert_entry instead of push_back in engine.cc.
  * Fixed the code to a point where –Wreorder warnings don’t show anymore.
 
-
-
 Nicolas Juarez (8:30-9:30AM):
- * Fixed comments and indentation
+ * Fixed comments and indentation.
 
 Daniel Koon (2:10-3:13PM):
- * Defined find_tuple_index
- * Defined dropTuple, dropTable, setTable and showTable
+ * Defined find_tuple_index in engine.cc.
+ * Defined dropTuple, dropTable, closeTable, setTable and showTable in engine.cc
 
 Rabia Gunonu (2:10-3:13PM):
- * Added constructors
+ * Added constructors.
 
 GROUP (4:00-6:30PM):
  * Rearranged logic readability. Some lines are easier to read now.

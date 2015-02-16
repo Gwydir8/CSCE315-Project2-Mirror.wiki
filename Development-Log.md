@@ -1,20 +1,20 @@
 #Development Log
 
-####  February 5, 2015(9:00-9:20AM):
+#### February 5, 2015(9:00-9:20AM):
 
 Sam Gwydir
  * Created repository.
  * Created development log and design document stubs.
  * Created team info page
 
-* February 9, 2015
+#### February 9, 2015
 
 Sam Gwydir (10:00-11:00AM): 
  * Added execDML to engine.h
  * Declared and added return type for createTable in engine.h
  * Added new functions to engine.h and commented on parts that have to be implemented.
 
-* February 10, 2015
+#### February 10, 2015
 
 Sam Gwydir (3:10-4:00PM):
  * Added Sqltypes.h to the engine folder.
@@ -22,7 +22,7 @@ Sam Gwydir (3:10-4:00PM):
  * Added an INVALID type to sqltypes.h
  * Changed createTable in engine.h.
 
-* February 11, 2015
+#### February 11, 2015
 
 Daniel Koon (5:03-6:11PM): 
  * Added setters to attribute.h .
@@ -33,7 +33,7 @@ Sam Gwydir (8:00-8:39PM):
  * Added more function declarations to engine.h: dropTable, inserTuple, showTable, 
  dropTuple and closeTable.
 
-* February 12, 2015
+#### February 12, 2015
 
 Daniel Koon (7:12-9:09PM):
  * Added getters and setters to relation.h.
@@ -41,7 +41,7 @@ Daniel Koon (7:12-9:09PM):
  * Implemented engine.h, engine.cc and relation.h: added find_table, get_table, 
  get_all_tables and rename_attribute.
 
-* February 13, 2015
+#### February 13, 2015
 
 GROUP (4:10-5:10PM):
  * Changed attribute.h to column.h, now there is no need for attributes.
@@ -56,7 +56,7 @@ Daniel Koon (6:00-7:12PM):
 Nicolas Juarez (6:13-6:45PM):
  * Added rename_table to relation.h.
 
-* February 14, 2015
+#### February 14, 2015
 
 Rabia Gunonu (5:20-6:22PM):
  * Fixed unsigned int errors in engine.cc.
@@ -73,7 +73,7 @@ Sam Gwydir (6:10-7:22PM):
  * Added build instructions and fixed Cmake.
  * Compiled the files.
 
-* February 15, 2015:
+#### February 15, 2015:
 
 Sam Gwdir (9:00-11:03AM)
  * Created a line drawing function in main.cc.

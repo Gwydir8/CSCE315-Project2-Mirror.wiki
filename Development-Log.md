@@ -106,3 +106,28 @@ Sam Gwydir (9:30-11:45):
 
 GROUP(11:45-11:50PM):
  * Did final testing and compiling before turning in the assignment.  
+
+#### February 16, 2015:
+Sam Gwydir:
+* Reformatted files for readability.
+* Relocated files into lib.
+* Fixed errors that occurred during the completion of the remaing parts.
+
+#### February 17, 2015:
+Sam Gwydir:
+* Completed the remaining features of the DBE.
+* Added grammer.h.
+
+#### February 18, 2015:
+Sam Gwydir:
+* Fixed compiling errors.
+
+#### February 19, 2015:
+Sam Gwydir:
+* Added Grammar to grammar.h.
+* Made build install boost and ccache.
+* Fixed compiling errors.
+
+Daniel Koon:
+* Added Grammar to grammar.h.
+* Fixed compiling errors.

@@ -150,3 +150,13 @@ Sam Gwydir:
 Sam Gwydir:
 * Implemented grammar.h, engine.cc, engine.h, main.cc and grammar_objects.h so that 
 engine directly uses grammar to parse SQL.
+
+#### February 28, 2015:
+
+Sam Gwydir:
+
+#### March 1, 2015:
+
+Sam Gwydir:
+
+Daniel Koon:

@@ -116,7 +116,7 @@ Sam Gwydir:
 #### February 17, 2015:
 Sam Gwydir:
 * Completed the remaining features of the DBE.
-* Added grammer.h.
+* Added grammar.h.
 
 #### February 18, 2015:
 Sam Gwydir:
@@ -131,3 +131,22 @@ Sam Gwydir:
 Daniel Koon:
 * Added Grammar to grammar.h.
 * Fixed compiling errors.
+
+#### February 20, 2015:
+
+Sam Gwydir:
+* Deleted some functions that did not work in grammar.h.
+
+Daniel Koon:
+* Fixed compiling errors.
+
+#### February 21, 2015:
+
+Sam Gwydir:
+* Added sample phrases to main.cc
+
+#### February 27, 2015:
+
+Sam Gwydir:
+* Implemented grammar.h, engine.cc, engine.h, main.cc and grammar_objects.h so that 
+engine directly uses grammar to parse SQL.

@@ -154,9 +154,18 @@ engine directly uses grammar to parse SQL.
 #### February 28, 2015:
 
 Sam Gwydir:
+* Removed parser.h and parser.cc.
+* Updated grammar.h, engine.cc, grammar_objects.h and main.cc. 
+* Fixed compiling errors.
 
 #### March 1, 2015:
 
 Sam Gwydir:
+* Moved command to use expressions.
+* Removed unused functions in engine.cc.
+* Fixed compiling errors.
 
 Daniel Koon:
+* Fixed unsigned comparison warnings.
+* Added parser.cc and parser.h.
+* Fixed compiling errors.

@@ -163,9 +163,16 @@ Sam Gwydir:
 Sam Gwydir:
 * Moved command to use expressions.
 * Removed unused functions in engine.cc.
+* Implemented grammar.h and grammar_objects.h so that all commands have recursive expressions.
+* Moved function definitions from grammar_objects.h to grammar_objects.cc.
+* Fixed header declarations.
+* Fixed parser.cc and parser.h so that grammar and objects can be included without errors.
 * Fixed compiling errors.
 
 Daniel Koon:
 * Fixed unsigned comparison warnings.
 * Added parser.cc and parser.h.
+* Added engine methods that took relation as arguments.
+* Added relation rename_column.
+* Defined some of the command layout in engine.cc, engine.h and parser.cc.
 * Fixed compiling errors.

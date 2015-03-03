@@ -24,6 +24,7 @@
 
 * Jerego Orlino
   * jjo498@tamu.edu
+
 ## Our Partner Team (They Use Our DBMS) (#14)
 * Martin Fracker
   * mfracker@tamu.edu

@@ -1,10 +1,6 @@
-#Report Outline
-> Reports typically entail an introduction to the problem, some plan for how to solve it, some information about the actual solution implemented (including problems encountered along the way and how they were solved), some analysis of the solution as implemented (is it fast, slow, big, small, etc.), and some ideas for how to make it better or things to have done differently.
->  
-> From the project spec's, you should include the post-production notes, the individual workload distribution, and the development log, at a minimum.
-
 > 1. Team information (team name, members' names, who did what, did each member
 > do a fair share of the work)
+Team 15 consists of : Rabia Gunonu, Sam Gwydir, Nick Juarez, and Daniel Koon. Rabia and Nick were the application group; Daniel and Sam were the database group. Every member contributed as much they could. However, we could not say the work was equal because the database required a lot more work than the application.
 > 2. Statement of the problem, significance, etc.
 > 3. Restrictions and limitations
 > 4. Explanation of your approach (analysis to choose a strategy for programming the project, how you coded it, etc.)

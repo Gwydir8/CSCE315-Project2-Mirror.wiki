@@ -1,5 +1,5 @@
-> 1. Team information (team name, members' names, who did what, did each member
-> do a fair share of the work)
+1. Team information (team name, members' names, who did what, did each member
+do a fair share of the work)
 Team 15 consists of : Rabia Gunonu, Sam Gwydir, Nick Juarez, and Daniel Koon. Rabia and Nick were the application group; Daniel and Sam were the database group. Every member contributed as much they could. However, we could not say the work was equal because the database required a lot more work than the application.
 > 2. Statement of the problem, significance, etc.
 > 3. Restrictions and limitations

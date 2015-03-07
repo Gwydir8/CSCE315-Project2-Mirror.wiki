@@ -9,5 +9,6 @@ This project consisted of two parts, the database management system and the data
 ### 7. Conclusions - What did you show? What did you learn?
 ### 8. Future research (how your program could be improved or extended)
 ### 9. Instructions on how to run your program
+To compile type: ./build.sh
 ### 10. Listing of the COMMENTED program
 ### 11. Bibliography - references used, if any

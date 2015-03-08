@@ -8,6 +8,8 @@ Many restrictions and limitations were encountered along the way of this project
 ### 5. Sample run (screen shots)
 ### 6. Results and analysis
 ### 7. Conclusions - What did you show? What did you learn?
+In conclusion, we ultimately learned how database systems work. We learned how database engine and parser works together and how they link with an application. In our project we showed the best way to implement a database management system from our point of view. We learned that using large libraries like Boost and distributing them to others is difficult and time consuming but it’s worth it in the end because it saves time as well. It saves time because Boost helped us do less debugging. We also learned the hardships of having to work with not only one group but working with two other groups as well.
+
 ### 8. Future research (how your program could be improved or extended)
 In the future our program could be improved by changing the parser. Our project would be better if we could make the parser compile faster, to do this we could break apart the parser and then link it later. Another way to improve our program would be to have different debug levels.
 ### 9. Instructions on how to run your program
